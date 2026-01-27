@@ -1,0 +1,80 @@
+#+title: Readme
+
+My website, built with Hugo.
+
+* Scripts
+
+** Test with draft posts ON, navigating to new changes
+
+#+begin_src sh :shebang "#!/usr/bin/env sh" :tangle ./test.sh
+hugo server -D --disableFastRender --navigateToChanged
+#+end_src
+
+** Test with draft posts OFF, navigating to any new change
+
+#+begin_src sh :shebang "#!/usr/bin/env sh" :tangle ./test-nodrafts.sh
+hugo server --disableFastRender --navigateToChanged
+#+end_src
+
+** Test and clean up
+
+#+begin_src sh :shebang "#!/usr/bin/env sh" :tangle ./test-cleanup.sh
+hugo server --disableFastRender --navigateToChanged --cleanDestinationDir
+#+end_src
+
+** Deploy site to public web
+
+#+begin_src sh :shebang "#!/usr/bin/env sh" :tangle deploy.sh
+USER=root
+CHOWN_USER=www-data
+HOST=calebdeanwatson.com
+# The directory where your web site files should go
+DIR=/var/www/calebdeanwatson/ 
+
+# Delete everything on the server that's not in the local public folder
+hugo && rsync --chown=${CHOWN_USER}:${CHOWN_USER} -avz --delete public/ ${USER}@${HOST}:${DIR} 
+
+exit 0
+#+end_src
+
+** Test .css file changes
+
+Changes to .css files won't update in previews unless you run ~hugo serve~:
+
+#+begin_src sh :shebang "#!/usr/bin/env sh" :tangle test-serve.sh
+hugo serve
+#+end_src
+
+* Configuration
+
+** Site config
+
+#+begin_src toml :tangle ./config.toml
+baseURL = 'https://calebdeanwatson.com/'
+languageCode = 'en-us'
+title = 'calebdeanwatson.com'
+theme = "chugo"
+enableGitInfo = true
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[params]
+  [params.author]
+    name = 'Caleb Watson' # Your name without a period at the end.
+    email = 'calebdeanwatson@gmail.com' # Your email.
+  [params.copyright]
+    # type = 'Copyright'
+    type = '(no)Copyright'
+    # type = 'CC0 1.0 Public Domain: This work has been dedicated to the public domain under the CC0 1.0 Universal Public Domain Dedication.'
+    # type = 'CC BY-SA (Attribution-ShareAlike): Requires credit and sharing under the same license.'
+    # type = 'CC BY-NC (Attribution-NonCommercial): Allows use but not for commercial purposes.'
+    # type = 'CC BY-ND (Attribution-NoDerivatives): Allows sharing but not modifications'
+    # type = 'or whatever you like'
+    # symbol = '©'
+    symbol = '🄯'
+    preposition = 'by'
+    name = 'Caleb Watson.' # Your name followed by a period.
+    # statement = 'All rights reserved.'
+    statement = ''
+#+end_src

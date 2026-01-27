@@ -1,0 +1,27 @@
+baseURL = 'https://calebdeanwatson.com/'
+languageCode = 'en-us'
+title = 'calebdeanwatson.com'
+theme = "chugo"
+enableGitInfo = true
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[params]
+  [params.author]
+    name = 'Caleb Watson' # Your name without a period at the end.
+    email = 'calebdeanwatson@gmail.com' # Your email.
+  [params.copyright]
+    # type = 'Copyright'
+    type = '(no)Copyright'
+    # type = 'CC0 1.0 Public Domain: This work has been dedicated to the public domain under the CC0 1.0 Universal Public Domain Dedication.'
+    # type = 'CC BY-SA (Attribution-ShareAlike): Requires credit and sharing under the same license.'
+    # type = 'CC BY-NC (Attribution-NonCommercial): Allows use but not for commercial purposes.'
+    # type = 'CC BY-ND (Attribution-NoDerivatives): Allows sharing but not modifications'
+    # type = 'or whatever you like'
+    # symbol = '©'
+    symbol = '🄯'
+    preposition = 'by'
+    name = 'Caleb Watson.' # Your name followed by a period.
+    # statement = 'All rights reserved.'
+    statement = ''
