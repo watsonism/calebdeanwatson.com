@@ -1,0 +1,451 @@
+#+hugo_base_dir: ../
+
+* TODO My Favorite Movies :movies:@Movies:
+:PROPERTIES:
+:EXPORT_FILE_NAME: favorite-movies
+:EXPORT_DATE: 2026-01-27
+:END:
+
+This list is still a work in progress.
+
+⸻
+
+- Center Jenny (2013)
+- Fantastic Mr. Fox (2009)
+- Goodfellas (1990)
+- I-Be Area (2007)
+- Mulholland Drive (2001)
+- Reservoir Dogs (1992)
+- Robin Hood (1973)
+- The Jungle Book (1967)
+- The Lion King (1994)
+- Zootopia (2016)
+
+* TODO My Favorite Video Games :games:@Games:
+:PROPERTIES:
+:EXPORT_FILE_NAME: favorite-games
+:EXPORT_DATE: 2026-01-27
+:END:
+
+This list is still a work in progress.
+
+⸻
+
+- Alien Hunt
+- Amazing Cultivation Simulator
+- Counter-Strike (1.6, Source, and Global Offensive—have yet to try the more recent one)
+- Cruelty Squad
+- DOOM
+- Disco Elysium
+- Dwarf Fortress
+- Elin
+- Garry's Mod
+- HITMAN World of Assassination (a.k.a. Hitman III)
+- Half-Life 1
+- Half-Life 2
+- Half-Life 2: Deathmatch
+- Half-Life 2: Episode One
+- Half-Life 2: Episode Two
+- Hard Time III
+- Hoyle's Casino 2009
+- Kenshi
+- LEGO® Star Wars™ - The Complete Saga
+- Left 4 Dead 2
+- MORDHAU
+- Mon Bazou
+- Monster Rancher 2
+- PAYDAY 2
+- POSTAL 2
+- Project Zomboid
+- Quake Live
+- Raft
+- RimWorld
+- Rust
+- Shadows of Doubt
+- Shoppe Keep
+- Sid Meier's Civilization V
+- Space Station 13
+- Stellaris
+- Streamer Life Simulator 2
+- Sven Co-op
+- Synergy
+- Team Fortress 2
+- The Elder Scrolls IV: Oblivion
+- The Elder Scrols III: Morrowind
+- The Long Drive
+- Workers & Resources: Soviet Republic
+- Yakuza 0
+
+* TODO My Favorite Channels :channels:youtube:
+:PROPERTIES:
+:EXPORT_FILE_NAME: favorite-channels
+:EXPORT_DATE: 2026-01-27
+:END:
+
+This list is still a work in progress.
+
+⸻
+
+- Wyattxhim
+- Forgotten Weapons
+- Cathode Ray Dude
+- Type-56
+
+* DONE My Favorite Sites :links:
+:PROPERTIES:
+:EXPORT_FILE_NAME: links
+:EXPORT_DATE: 2026-01-27
+:END:
+
+This list is still a work in progress.
+
+⸻
+
+#+begin_quote
+"A one-sided webring never hurt nobody."
+#+end_quote
+
+⸻
+
+- [[http://aleph0.clarku.edu/~djoyce/mathhist/mathhist.html][History of Mathematics]]
+- [[https://animated-mathematics.net/][Animated Mathematics]]
+- [[https://bearandbeagle.store/][Bear & Beagle]]
+- [[https://chickenonaraft.com/][Chicken on a Raft]]
+- [[https://crouton.net/][Crouton]]
+- [[https://csdb.dk/][[CSDb] - The Commodore 64 Scene Database]]
+- [[https://en.openrussian.org/][OpenRussian]]
+- [[https://fediverse.party/][Fediverse.Party]] 
+- [[https://foxesarereal.com/][FOXES ARE REAL]]
+- [[https://halome.nu/][Halo 1 Main Menu]]
+- [[https://hitmen.c02.at/index.html][Home of the Hitmen]]
+- [[https://infinitemac.org/][Infinite Mac]]
+- [[https://kewlers.scene.org/][keWlers!!1]]
+- [[https://landchad.net/][LandChad]]
+- [[https://newjazz.dk/][NewJazz by Oliver Prehn]]
+- [[https://priyom.org/][Priyom]]
+- [[https://sundaysplayzone.org/][Sundays Playzone]]
+- [[https://vandalism.news/][Vandalism News]]
+- [[https://visualgo.net/en][VisuAlgo]]
+- [[https://www.cameronsworld.net/][Cameron's World]]
+- [[https://www.chrismaggio.biz/][Chris Maggio Photography]]
+- [[https://www.derekerdman.com/][Derek Erdman's Digital Infinity Palace]]
+- [[https://www.lawlessfrench.com/][Lawless French]]
+- [[https://www.sinkdog.com/all][Sinkdog archive]]
+- [[https://www.tane.us/][t8ne]]
+- [[https://www.windy.com/][Windy]]
+- [[https://www.hitwebcounter.com/][HitWebCounter]]
+
+⸻
+
+#+begin_quote
+"These are a few of my fav-orite things~"
+#+end_quote
+
+⸻
+
+#+begin_quote
+"Think of it as a public-facing folder for your most cherished bookmarks."
+#+end_quote
+
+⸻
+
+* TODO My Favorite Music :art:music:@Music:
+:PROPERTIES:
+:EXPORT_FILE_NAME: music
+:EXPORT_DATE: 2026-01-27
+:END:
+
+** Artists, Groups, Bands, or Collective Performance Groups
+
+*** "Weird Al" Yankovic
+*** 8-Ball & MJG
+*** aaronmaxwell
+*** Acid Bath
+*** Afroman
+*** AFX
+*** Amon Tobin
+*** Aphex Twin
+*** Arca
+*** Autechre
+*** BADBADNOTGOOD
+*** BATS
+
+/BATS/ spelled backward is /STAB/.
+
+*** Black Moth Super Rainbow
+
+The band—often abbreviated as /BSMR/—includes Tom Fec, who performs solo under the nom d'art Tobacco, and Maureen Elizabeth Boyle, the sole artist behind The Seven Fields of Aphelion.
+
+*** BODYGUARD
+
+I recommend /Silica Gel/.
+
+*** C-Murder
+*** Ceephax Acid Crew
+*** Cutty Ranks
+*** Cybotron
+*** Cypress Hill
+*** D'Angelo
+*** D-Styles
+
+A five-person turntablism group.
+
+*** Daft Punk
+*** Danny Brown
+*** Daughters
+*** Dead Kennedys
+*** Death From Above 1979
+*** Demon Queen
+
+Demon Queen is a two-person act featuring Tobacco and Zackey Force Funk.
+
+*** Detroit Grand Pubahs
+*** DEVO
+*** Digital Mystikz
+*** Disco D
+*** Dizzee Rascal
+*** DJ Craze
+
+/Bow Down Breaks/ is a record made for turntablists to use in their work, but I like listening to those kind of records on their own merits. They make for good background music.
+
+*** DJ Deeon
+*** DJ Flare
+*** DJ Funk
+*** DJ GÓWIENKO
+*** DJ Hype
+*** DJ Krush
+*** DJ McNulty
+*** DJ Michael
+*** DJ Pooch
+*** DJ Q-Bert
+*** DJ Rashad
+*** DJ Slugo
+
+The /DJ/ stands for /Disc Jockey/.
+
+*** DJ Smokey
+*** DJ Snowflake
+*** DJ Zinc
+*** DJ Zirk
+*** Dog Park Dissidents
+*** Dolphins Into The Future
+*** Dopplereffekt
+*** Dr. John
+*** DZA
+*** Earl
+*** Earth
+*** Eazy Iovine
+*** EPROM
+*** Erik Satie
+*** Eyeliner
+*** Fat Nick
+*** Fatboy Slim
+*** Flux Information Sciences
+*** Frank Zappa
+*** Funkadelic
+*** Ganja Kru
+*** Gary Numan
+*** Ghibli
+
+2011, Rare Pleasures, and Pythia are all great works.
+
+*** Gorillaz
+*** Gucci Mane
+*** Gwen Stefani
+
+Despite her being a christian nationalist nowadays, her greatest hits are still magnificent.
+
+*** Hashim
+
+Go listen to the song Al Naayfish if you haven't already.
+
+*** Herbie Hancock
+
+Go listen to Herbie Hancock and the Headhunters 5-song album if you haven't heard it before. If you're short on time, listen to the songs Chameleon and Watermelon Man.
+
+*** Hideki Naganuma
+
+#+begin_quote
+Nigh a winner, pay the front line, take the don'ts
+He's coming out again for a new point
+Get your bets down, ladies and gentlemen!
+#+end_quote
+
+Funky Dealer samples [[https://www.youtube.com/watch?v=-eNCraOoPcE][Casino Dealer Calls out Dice Throws - YouTube]].
+
+#+begin_quote
+Ain't nothin' like a funky beat!
+#+end_quote
+
+*** Hudson Mohawke
+*** Hugh Laurie
+
+Yes, /that/ Hugh Laurie. The one that played Dr. House in House M.D.
+
+*** Human Resources
+*** Igorrr
+*** Kid606
+*** Kingpin Skinny Pimp
+*** Mr. Oizo
+*** Parliament
+*** Phuture
+*** RP Boo
+
+The /RP/ stands for /Record Player/.
+
+*** RXK Nephew
+*** Sean Paul
+*** Shabba Ranks
+*** Shakewell
+*** Shawn Ferrari
+*** Sleep
+*** Squarepusher
+*** Swans
+*** The Beach Boys
+*** The Beastie Boys
+*** The Descendants
+*** The Seven Fields of Aphelion
+
+A solo project by Maureen Elizabeth Boyle.
+
+*** The Specials
+*** The Tuss
+*** Tobacco
+
+A solo project by Tom Fec.
+
+*** Young Jeezy
+
+* DONE Recommended Software :software:@Software:
+:PROPERTIES:
+:EXPORT_FILE_NAME: software-i-use-like-or-appreciate
+:EXPORT_DATE: 2026-01-27
+:END:
+
+** Free Software
+
+*** Video
+
+**** OBS Studio
+
+Free and open source software for live streaming and recording.
+
+*** Audio
+
+**** RaySession
+
+**** [[https://ardour.org/][Ardour]]
+
+**** [[https://www.airwindows.com/][airwindows plugins]]
+
+*** Text Editors
+
+**** [[https://www.gnu.org/software/emacs/][GNU Emacs]], specifically [[https://github.com/doomemacs/doomemacs/][the DOOM Emacs framework by Henrik Lissner]].
+
+GNU Emacs plugins I use:
+
+~achievements~
+
+~citar-org-roam~
+
+~elcord~
+
+~evil-mode~ (with the ~+everywhere~ flag enabled) (Vim key-bindings)
+
+~emms~
+
+~lispy~ and ~lispyville~
+
+~lorem-ipsum~
+
+~org-auto-tangle~
+
+~org-download~
+
+~org-drill~
+
+~org-fragtog~
+
+~org-heatmap~
+
+~org-roam-ui~
+
+~org-roam~ (specifically v2)
+
+~ox-hugo~
+
+~palimpsest-mode~
+
+~paredit~
+
+~random-splash~image~
+
+~sicp~
+
+~simple-httpd~
+
+~sly~
+
+and many, many more.
+
+Note: these are subject to change often and primarily informed/influenced by the aforementioned DOOM Emacs. Regardless, here are a few highlights off the top of my head.
+
+*** Utilities
+
+**** Duplicati
+
+**** Timeshift / Timeshift-GTK
+
+**** tldr / tealdeer
+
+**** SetACL / SetACL Studio
+
+**** TeraCopy
+
+TeraCopy is free, but there is a pro version that allows for exporting reports after copying or moving files. For Windows.
+
+** Paid Software
+
+*** Audio
+
+**** Ableton Live
+
+**** Cocko's Reaper
+
+*** Utilities
+
+**** TeraCopy Pro
+
+TeraCopy is free, but there is a pro version that allows for exporting reports after copying or moving files. For Windows.
+
+**** Microsoft Program Install and Uninstall Troubleshooter
+
+Free to download and use but obviously you would have to be using Microsoft Windows in order to run into the kind of problems this troubleshooter is meant to fix.
+
+**** [[https://www.resplendence.com/downloads][Resplendence Software]]
+
+Resplendence software has a number of nifty pieces of software aimed at Windows-based computers.
+
+* DONE My Links :intro:links:@Links:
+:PROPERTIES:
+:EXPORT_FILE_NAME: my-links
+:EXPORT_DATE: 2026-01-27
+:END:
+
+** CONTACT 📬📧
+
+[[mailto:calebdeanwatson+contact@gmail.com][EMAIL]] 📬📧
+
+[[mailto:calebdeanwatson+business@gmail.com][BUSINESS INQUIRIES]] 📬📧
+
+** SOCIAL MEDIA 💻
+
+*** PROGRAMMING 💻
+
+[[https://github.com/watsonism][GITHUB]] 💻
+
+* Footnotes
+* COMMENT Local Variables                          :ARCHIVE:
+# Local Variables:
+# eval: (org-hugo-auto-export-mode t)
+# End:
