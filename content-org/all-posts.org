@@ -1,4 +1,6 @@
 #+hugo_base_dir: ../
+#+hugo_options: tex:t
+#+options: tex:t
 
 * TODO My Favorite Movies :movies:@Movies:
 :PROPERTIES:
