@@ -97,5 +97,6 @@ unsafe = true
 <br>
 <br>
 BTC: 1Pzk2ZDTMujgtWMvbkMeY27zZUm9aNTJfm
+XMR: 868ntDSrFof8fBmMeqXsen96Cje81EDoYRP3zmCDH1ChcNgAoDzuRJ6KcGg3FP8W9s7K7EomX8398f1DBkwe4vnMAvakPnr
 </center>
 #+end_src
