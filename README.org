@@ -51,9 +51,8 @@ hugo serve
 
 #+begin_src toml :tangle ./config.toml
 baseURL = 'https://calebdeanwatson.com/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = 'calebdeanwatson.com'
-theme = "chugo"
 enableGitInfo = true
 
 [markup.goldmark.renderer]
@@ -86,19 +85,7 @@ unsafe = true
 *** Footer
 
 #+begin_src html :tangle ./layouts/partials/footer.html
-<center>
-
-<br>
-⸻
 <p>{{ .Site.Params.copyright.type }} {{.Site.Params.copyright.symbol}} {{ now.Year }} {{ .Site.Params.copyright.preposition}} {{ .Site.Params.copyright.name }} {{ .Site.Params.copyright.statement }}</p>
-<!-- hitwebcounter Code START -->
-<a href="https://www.hitwebcounter.com/" target="_blank">
-<img src="https://hitwebcounter.com/counter/counter.php?page=21473342&style=0007&nbdigits=9&type=ip&initCount=0" title="Free Tools" Alt="Free Tools"   border="0" /></a>                                    
-<!-- hitwebcounter Code STOP -->
-<br>
-<br>
 BTC: 1Pzk2ZDTMujgtWMvbkMeY27zZUm9aNTJfm
 <br>
-XMR: 868ntDSrFof8fBmMeqXsen96Cje81EDoYRP3zmCDH1ChcNgAoDzuRJ6KcGg3FP8W9s7K7EomX8398f1DBkwe4vnMAvakPnr
-</center>
 #+end_src

@@ -93,64 +93,6 @@ This list is still a work in progress.
 - Cathode Ray Dude
 - Type-56
 
-* DONE My Favorite Sites :links:
-:PROPERTIES:
-:EXPORT_FILE_NAME: links
-:EXPORT_DATE: 2026-01-27
-:END:
-
-This list is still a work in progress.
-
-⸻
-
-#+begin_quote
-"A one-sided webring never hurt nobody."
-#+end_quote
-
-⸻
-
-- [[http://aleph0.clarku.edu/~djoyce/mathhist/mathhist.html][History of Mathematics]]
-- [[https://animated-mathematics.net/][Animated Mathematics]]
-- [[https://bearandbeagle.store/][Bear & Beagle]]
-- [[https://chickenonaraft.com/][Chicken on a Raft]]
-- [[https://crouton.net/][Crouton]]
-- [[https://csdb.dk/][[CSDb] - The Commodore 64 Scene Database]]
-- [[https://en.openrussian.org/][OpenRussian]]
-- [[https://fediverse.party/][Fediverse.Party]] 
-- [[https://foxesarereal.com/][FOXES ARE REAL]]
-- [[https://halome.nu/][Halo 1 Main Menu]]
-- [[https://hitmen.c02.at/index.html][Home of the Hitmen]]
-- [[https://infinitemac.org/][Infinite Mac]]
-- [[https://kewlers.scene.org/][keWlers!!1]]
-- [[https://landchad.net/][LandChad]]
-- [[https://newjazz.dk/][NewJazz by Oliver Prehn]]
-- [[https://priyom.org/][Priyom]]
-- [[https://sundaysplayzone.org/][Sundays Playzone]]
-- [[https://vandalism.news/][Vandalism News]]
-- [[https://visualgo.net/en][VisuAlgo]]
-- [[https://www.cameronsworld.net/][Cameron's World]]
-- [[https://www.chrismaggio.biz/][Chris Maggio Photography]]
-- [[https://www.derekerdman.com/][Derek Erdman's Digital Infinity Palace]]
-- [[https://www.lawlessfrench.com/][Lawless French]]
-- [[https://www.sinkdog.com/all][Sinkdog archive]]
-- [[https://www.tane.us/][t8ne]]
-- [[https://www.windy.com/][Windy]]
-- [[https://www.hitwebcounter.com/][HitWebCounter]]
-
-⸻
-
-#+begin_quote
-"These are a few of my fav-orite things~"
-#+end_quote
-
-⸻
-
-#+begin_quote
-"Think of it as a public-facing folder for your most cherished bookmarks."
-#+end_quote
-
-⸻
-
 * TODO My Favorite Music :art:music:@Music:
 :PROPERTIES:
 :EXPORT_FILE_NAME: music
@@ -336,13 +278,13 @@ Free and open source software for live streaming and recording.
 
 **** RaySession
 
-**** [[https://ardour.org/][Ardour]]
+**** Ardour
 
-**** [[https://www.airwindows.com/][airwindows plugins]]
+**** airwindows plugins
 
 *** Text Editors
 
-**** [[https://www.gnu.org/software/emacs/][GNU Emacs]], specifically [[https://github.com/doomemacs/doomemacs/][the DOOM Emacs framework by Henrik Lissner]].
+**** GNU Emacs, specifically the DOOM Emacs framework by Henrik Lissner.
 
 GNU Emacs plugins I use:
 
@@ -424,7 +366,7 @@ TeraCopy is free, but there is a pro version that allows for exporting reports a
 
 Free to download and use but obviously you would have to be using Microsoft Windows in order to run into the kind of problems this troubleshooter is meant to fix.
 
-**** [[https://www.resplendence.com/downloads][Resplendence Software]]
+**** Resplendence Software
 
 Resplendence software has a number of nifty pieces of software aimed at Windows-based computers.
 

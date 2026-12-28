@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ site.Title }}</title>
+<style>
+body { background: #14191a; color: #eef1f0; font-family: sans-serif; width: 80%; margin: auto; padding: 25px 0 8px; text-align: center; line-height: 1.5; overflow-wrap: anywhere; }
+a { color: #7fd1b9; }
+a:hover { color: #c5d5d5; }
+h1 { font-family: serif; font-style: italic; color: #8fa3a0; }
+h2, h3 { font-family: monospace; color: #3fa98f; }
+nav a { margin: 0 .5rem; }
+.articlelist { display: block; font-family: monospace; font-size: 1.25em; }
+article ul, article ol { display: inline-block; text-align: left; }
+footer { margin-top: 3rem; }
+img { max-width: 100%; }
+</style>
+</head>
+<body>
+<header>
+<h1>{{ site.Title }}</h1>
+<nav><a href="/">Home</a><a href="/posts/">Posts</a><a href="/categories/">Categories</a><a href="/tags/">Tags</a></nav>
+</header>
+<main>{{ block "main" . }}{{ end }}</main>
+<footer>{{ partial "footer.html" . }}</footer>
+</body>
+</html>

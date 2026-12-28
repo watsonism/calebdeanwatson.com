@@ -1,0 +1,7 @@
+{{ define "main" }}
+<h1>Article list</h1>
+{{ range $name, $pages := site.Taxonomies.categories }}
+<h2>{{ $pages.Page.Title }}</h2>
+{{ range $pages.Pages }}<a class="articlelist" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+{{ end }}
+{{ end }}

@@ -24,16 +24,16 @@ Free and open source software for live streaming and recording.
 #### RaySession {#raysession}
 
 
-#### [Ardour](https://ardour.org/) {#ardour}
+#### Ardour {#ardour}
 
 
-#### [airwindows plugins](https://www.airwindows.com/) {#airwindows-plugins}
+#### airwindows plugins {#airwindows-plugins}
 
 
 ### Text Editors {#text-editors}
 
 
-#### [GNU Emacs](https://www.gnu.org/software/emacs/), specifically [the DOOM Emacs framework by Henrik Lissner](https://github.com/doomemacs/doomemacs/). {#gnu-emacs-specifically-the-doom-emacs-framework-by-henrik-lissner-dot}
+#### GNU Emacs, specifically the DOOM Emacs framework by Henrik Lissner. {#gnu-emacs-specifically-the-doom-emacs-framework-by-henrik-lissner-dot}
 
 GNU Emacs plugins I use:
 
@@ -129,6 +129,6 @@ TeraCopy is free, but there is a pro version that allows for exporting reports a
 Free to download and use but obviously you would have to be using Microsoft Windows in order to run into the kind of problems this troubleshooter is meant to fix.
 
 
-#### [Resplendence Software](https://www.resplendence.com/downloads) {#resplendence-software}
+#### Resplendence Software {#resplendence-software}
 
 Resplendence software has a number of nifty pieces of software aimed at Windows-based computers.
